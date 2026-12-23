@@ -12,15 +12,15 @@
   },
   "dependencies": {
     "@mint.club/v2-sdk": "file:..",
-    "@scalar/api-reference-react": "^0.9.77",
+    "@scalar/api-reference-react": "^0.9.107",
     "@types/react": "^19.3.0",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
     "typescript": "^6.0.3",
-    "vocs": "^1.4.1",
+    "vocs": "^2.14.1",
     "wagmi": "^3.7.7"
   },
   "devDependencies": {
-    "vercel": "^62.2.0"
+    "vercel": "^69.8.0"
   }
 }
